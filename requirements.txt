@@ -1,0 +1,9 @@
+# Inteligencia Artificial y Big Data
+# Python 3.12
+
+# Inteligencia artificial generativa
+google-genai==3.12.0
+
+# Notebooks
+jupyterlab==4.6.5
+ipykernel==7.4.0

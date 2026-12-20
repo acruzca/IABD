@@ -1,1 +1,47 @@
 /PIA02/error_gemini.txt
+
+# Sistemas operativos
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Entornos virtuales
+.venv/
+venv/
+.conda/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credenciales y configuracion privada
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editores
+.vscode/
+.idea/
+
+# Registros y temporales
+*.log
+*.tmp
+*~
+
+# Hadoop y copias locales
+copias-seguridad/
+hdfs-interno/
